@@ -23,12 +23,12 @@ I like turning messy processes into clean, reliable data, and shipping apps that
 
 </div>
 
-| | Project | What it does |
-|:-:|---|---|
-| <img src="assets/px/shelf.svg" width="40" alt=""> | **[Anaquel](https://github.com/ThanatosPi/anaquel)** · capstone, team of 9 | An agent reviews a store's sales every night and recommends whether to liquidate, hold or restock each product. The owner approves before anything runs. Kotlin · Compose · PostgreSQL · Python |
-| <img src="assets/px/clipboard.svg" width="40" alt=""> | **Registro IS** · community program | Android app for daily attendance, evidence and a log. Data encrypted on the phone, offline queue, sync to Google Sheets. Kotlin · Room + SQLCipher · OAuth |
-| <img src="assets/px/book.svg" width="40" alt=""> | **Library visitors** · university | Web system in real use to record and analyze library visits, with a Gemini assistant and a local rules engine as fallback. React · Express 5 · SQL Server |
-| <img src="assets/px/barcode.svg" width="40" alt=""> | **CODE128 scanner** · iOS + Android | The same native app twice: reads CODE128 with the camera and decodes a custom format. Swift · SwiftUI · Kotlin · Compose |
+| Project | What it does |
+|---|---|
+| <img src="assets/px/shelf.svg" width="36" alt=""><br>**[Anaquel](https://github.com/ThanatosPi/anaquel)** · capstone, team of 9 | An agent reviews a store's sales every night and recommends whether to liquidate, hold or restock each product. The owner approves before anything runs. Kotlin · Compose · PostgreSQL · Python |
+| <img src="assets/px/clipboard.svg" width="36" alt=""><br>**Registro IS** · community program | Android app for daily attendance, evidence and a log. Data encrypted on the phone, offline queue, sync to Google Sheets. Kotlin · Room + SQLCipher · OAuth |
+| <img src="assets/px/book.svg" width="36" alt=""><br>**Library visitors** · university | Web system in real use to record and analyze library visits, with a Gemini assistant and a local rules engine as fallback. React · Express 5 · SQL Server |
+| <img src="assets/px/barcode.svg" width="36" alt=""><br>**CODE128 scanner** · iOS + Android | The same native app twice: reads CODE128 with the camera and decodes a custom format. Swift · SwiftUI · Kotlin · Compose |
 
 <div align="center">
 
