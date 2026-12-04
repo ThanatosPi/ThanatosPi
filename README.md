@@ -19,16 +19,16 @@ I like turning messy processes into clean, reliable data, and shipping apps that
 
 <br>
 
-## ⚡ What I'm working on
+## <img src="assets/px/bolt.svg" width="28" alt=""> What I'm working on
 
 </div>
 
 | | Project | What it does |
 |:-:|---|---|
-| 🛒 | **[Anaquel](https://github.com/ThanatosPi/anaquel)** · capstone, team of 9 | An agent reviews a store's sales every night and recommends whether to liquidate, hold or restock each product. The owner approves before anything runs. Kotlin · Compose · PostgreSQL · Python |
-| 📋 | **Registro IS** · community program | Android app for daily attendance, evidence and a log. Data encrypted on the phone, offline queue, sync to Google Sheets. Kotlin · Room + SQLCipher · OAuth |
-| 📚 | **Library visitors** · university | Web system in real use to record and analyze library visits, with a Gemini assistant and a local rules engine as fallback. React · Express 5 · SQL Server |
-| 🔎 | **CODE128 scanner** · iOS + Android | The same native app twice: reads CODE128 with the camera and decodes a custom format. Swift · SwiftUI · Kotlin · Compose |
+| <img src="assets/px/shelf.svg" width="40" alt=""> | **[Anaquel](https://github.com/ThanatosPi/anaquel)** · capstone, team of 9 | An agent reviews a store's sales every night and recommends whether to liquidate, hold or restock each product. The owner approves before anything runs. Kotlin · Compose · PostgreSQL · Python |
+| <img src="assets/px/clipboard.svg" width="40" alt=""> | **Registro IS** · community program | Android app for daily attendance, evidence and a log. Data encrypted on the phone, offline queue, sync to Google Sheets. Kotlin · Room + SQLCipher · OAuth |
+| <img src="assets/px/book.svg" width="40" alt=""> | **Library visitors** · university | Web system in real use to record and analyze library visits, with a Gemini assistant and a local rules engine as fallback. React · Express 5 · SQL Server |
+| <img src="assets/px/barcode.svg" width="40" alt=""> | **CODE128 scanner** · iOS + Android | The same native app twice: reads CODE128 with the camera and decodes a custom format. Swift · SwiftUI · Kotlin · Compose |
 
 <div align="center">
 
@@ -36,7 +36,7 @@ I like turning messy processes into clean, reliable data, and shipping apps that
 
 <br>
 
-## 🛠️ Tools
+## <img src="assets/px/hammer.svg" width="28" alt=""> Tools
 
 **Mobile**<br>
 <img src="https://img.shields.io/badge/Kotlin-0b0904?style=for-the-badge&logo=kotlin&logoColor=e6b422" alt="Kotlin">
@@ -65,7 +65,7 @@ I like turning messy processes into clean, reliable data, and shipping apps that
 
 <br>
 
-## 🎓 Certifications
+## <img src="assets/px/medal.svg" width="28" alt=""> Certifications
 
 <a href="https://thanatospi.github.io/#stack"><img src="https://img.shields.io/badge/Oracle-4-e6b422?style=flat-square&labelColor=0b0904" alt="Oracle: 4"></a>
 <a href="https://thanatospi.github.io/#stack"><img src="https://img.shields.io/badge/Anthropic-5-e6b422?style=flat-square&labelColor=0b0904" alt="Anthropic: 5"></a>
@@ -74,8 +74,10 @@ I like turning messy processes into clean, reliable data, and shipping apps that
 
 <sub>Agentic AI · OCI 2025 · Data Platform 2025 Foundations Associate, and more. Each one can be verified from the portfolio.</sub>
 
-## 🌐 Languages
+## <img src="assets/px/globe.svg" width="28" alt=""> Languages
 
 Spanish (native) · English (C2) · French (basic) · Japanese (basic)
 
 </div>
+
+<img src="assets/px/city.svg" alt="Pixel-art city skyline" width="100%">
