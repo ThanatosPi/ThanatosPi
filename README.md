@@ -1,4 +1,8 @@
+<a href="https://thanatospi.github.io"><img src="assets/banner.svg" alt="Sebastián Vidal · ride the line at thanatospi.github.io" width="100%"></a>
+
 ### Hi, I'm Sebastián 👋
+
+**→ Interactive presentation (ES/EN): [thanatospi.github.io](https://thanatospi.github.io)**
 
 Software Engineering student at Universidad La Salle Nezahualcóyotl (Mexico City area).
 I build tools that people actually use, and I like turning messy processes into clean, reliable data.
