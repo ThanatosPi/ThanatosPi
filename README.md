@@ -1,4 +1,4 @@
-<a href="https://thanatospi.github.io"><img src="assets/banner.svg?v=pixel" alt="Sebastián Vidal · thanatospi.github.io" width="100%"></a>
+<a href="https://thanatospi.github.io"><img src="assets/banner-px.svg" alt="Sebastián Vidal · thanatospi.github.io" width="100%"></a>
 
 <div align="center">
 

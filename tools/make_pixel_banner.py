@@ -1,8 +1,8 @@
 """Pixel-art README banner (880x220): bitmap-font name, link button, night city with blinking windows.
-Writes assets/banner.svg. Pure SVG + SMIL, crisp pixels, gold on black."""
+Writes assets/banner-px.svg. Pure SVG + SMIL, crisp pixels, gold on black."""
 import pathlib, random
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "banner.svg"
+OUT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "banner-px.svg"
 W, H = 880, 220
 GOLD, PALE, DEEP, BRONZE, CREAM, INK = "#e6b422", "#f7d88c", "#b8860b", "#5a420c", "#f7f1e1", "#070604"
 
