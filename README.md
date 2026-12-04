@@ -9,11 +9,10 @@ I build tools that people actually use, and I like turning messy processes into 
   (Kotlin, Compose, encrypted local data, sync to Google Sheets).
 - **Stack:** Kotlin · Jetpack Compose · Swift · React · Node.js · Python · SQL Server · PostgreSQL · MySQL
 - **Interested in:** data, process automation and AI agents.
-- **Looking for:** a professional internship starting February 2027.
 
 📫 [LinkedIn](https://www.linkedin.com/in/emiliano-sebastian-vidal-merino-8948a5210)
 
 ---
 
 Estudiante de Ingeniería en Software en La Salle Neza. Construyo herramientas en uso real y me gusta
-convertir procesos desordenados en datos confiables. Busco prácticas profesionales desde febrero de 2027.
+convertir procesos desordenados en datos confiables.
